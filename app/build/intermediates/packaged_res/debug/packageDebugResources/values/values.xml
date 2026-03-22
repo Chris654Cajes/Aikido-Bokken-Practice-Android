@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="card_dark">#1A1A2E</color>
+    <color name="divider">#333355</color>
+    <color name="error_red">#FF1744</color>
+    <color name="gold_accent">#FFD54F</color>
+    <color name="indigo_accent">#536DFE</color>
+    <color name="indigo_blue">#3949AB</color>
+    <color name="indigo_dark">#1A237E</color>
+    <color name="indigo_light">#5C6BC0</color>
+    <color name="joint_orange">#FF6E40</color>
+    <color name="off_white">#F5F5F7</color>
+    <color name="panel_background">#EE0D0D22</color>
+    <color name="rich_black">#0A0A14</color>
+    <color name="skeleton_teal">#64FFDA</color>
+    <color name="success_green">#00E676</color>
+    <color name="surface_dark">#111120</color>
+    <color name="text_muted">#8888AA</color>
+    <color name="tray_background">#DD0A0A1A</color>
+    <color name="white">#FFFFFF</color>
+    <string name="app_name">Aikido Bokken Dojo</string>
+    <style name="Theme.AikidoBokken" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/indigo_blue</item>
+        <item name="colorPrimaryVariant">@color/indigo_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="colorSecondary">@color/indigo_accent</item>
+        <item name="colorOnSecondary">@color/white</item>
+        <item name="android:windowBackground">@color/rich_black</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

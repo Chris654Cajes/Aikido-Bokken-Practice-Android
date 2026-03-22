@@ -1,0 +1,42 @@
+[
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_technique_row.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_technique_row.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_technique_category.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_technique_category.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_key_point.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_key_point.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_session_card.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_session_card.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_stat_card.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_stat_card.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\activity_history.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\activity_history.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\activity_main.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\activity_practice.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\activity_practice.xml"
+    },
+    {
+        "merged": "com.aikido.bokken.app-mergeDebugResources-54:/layout/activity_main.xml",
+        "source": "com.aikido.bokken.app-main-57:/layout/activity_main.xml"
+    },
+    {
+        "merged": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-mergeDebugResources-54:\\layout\\item_breakdown_row.xml",
+        "source": "D:\\.gradle\\daemon\\8.11.1\\com.aikido.bokken.app-main-57:\\layout\\item_breakdown_row.xml"
+    }
+]

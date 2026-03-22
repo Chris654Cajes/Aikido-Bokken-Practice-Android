@@ -1,0 +1,82 @@
+[
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_activity_splash.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_bg_gradient.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/bg_gradient.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_activity_breathing_session.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/activity_breathing_session.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/anim_fade_in.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/anim/fade_in.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_activity_history.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/activity_history.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_btn_primary.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/btn_primary.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_dot_correct.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/dot_correct.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/anim_slide_up.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/anim/slide_up.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_orb_inner.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/orb_inner.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_orb_glow.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/orb_glow.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_dot_incorrect.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/dot_incorrect.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_bg_card.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/bg_card.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_activity_guide.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/activity_guide.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_app_icon.png.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/app_icon.png"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/anim_orb_pulse.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/anim/orb_pulse.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_divider_indigo.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/divider_indigo.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_item_session.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/item_session.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/layout_activity_main.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_btn_outline.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/btn_outline.xml"
+    },
+    {
+        "merged": "com.aikido.breath.app-merged_res-32:/drawable_progress_breath.xml.flat",
+        "source": "com.aikido.breath.app-main-34:/drawable/progress_breath.xml"
+    }
+]

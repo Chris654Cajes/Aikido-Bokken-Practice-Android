@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <!-- Decorative ring outer -->
+    <View
+        android:id="@+id/ringOuter"
+        android:layout_width="260dp"
+        android:layout_height="260dp"
+        android:background="@drawable/orb_glow"
+        android:alpha="0.3"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+    <!-- Orb center -->
+    <View
+        android:id="@+id/orbCenter"
+        android:layout_width="160dp"
+        android:layout_height="160dp"
+        android:background="@drawable/orb_inner"
+        app:layout_constraintTop_toTopOf="@id/ringOuter"
+        app:layout_constraintBottom_toBottomOf="@id/ringOuter"
+        app:layout_constraintStart_toStartOf="@id/ringOuter"
+        app:layout_constraintEnd_toEndOf="@id/ringOuter" />
+
+    <!-- App name -->
+    <TextView
+        android:id="@+id/tvAppName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="合氣道"
+        android:textSize="14sp"
+        android:textColor="#7986CB"
+        android:letterSpacing="0.4"
+        android:fontFamily="sans-serif-light"
+        app:layout_constraintTop_toBottomOf="@id/ringOuter"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="24dp" />
+
+    <TextView
+        android:id="@+id/tvKokyu"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="KOKYU"
+        android:textSize="42sp"
+        android:textColor="@color/white_pure"
+        android:fontFamily="sans-serif-thin"
+        android:letterSpacing="0.25"
+        app:layout_constraintTop_toBottomOf="@id/tvAppName"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp" />
+
+    <TextView
+        android:id="@+id/tvSubtitle"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Aikido Breath Training"
+        android:textSize="13sp"
+        android:textColor="#7986CB"
+        android:fontFamily="sans-serif-light"
+        android:letterSpacing="0.15"
+        app:layout_constraintTop_toBottomOf="@id/tvKokyu"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="6dp" />
+
+    <!-- Bottom loading indicator -->
+    <ProgressBar
+        android:id="@+id/progressLoading"
+        style="?android:attr/progressBarStyleHorizontal"
+        android:layout_width="120dp"
+        android:layout_height="2dp"
+        android:indeterminate="true"
+        android:indeterminateTint="@color/indigo_glow"
+        android:layout_marginBottom="60dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="breath · ki · harmony"
+        android:textSize="11sp"
+        android:textColor="#3F51B5"
+        android:letterSpacing="0.2"
+        android:fontFamily="sans-serif-light"
+        android:layout_marginBottom="36dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

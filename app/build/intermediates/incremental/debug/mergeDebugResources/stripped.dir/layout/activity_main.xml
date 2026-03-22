@@ -1,0 +1,384 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="32dp">
+
+        <!-- Top bar -->
+        <View
+            android:id="@+id/topBarLine"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@drawable/divider_indigo"
+            android:layout_marginTop="56dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Header -->
+        <TextView
+            android:id="@+id/tvGreeting"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="今日は"
+            android:textSize="12sp"
+            android:textColor="#5C6BC0"
+            android:letterSpacing="0.3"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="KOKYU"
+            android:textSize="32sp"
+            android:textColor="@color/white_pure"
+            android:fontFamily="sans-serif-thin"
+            android:letterSpacing="0.2"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="2dp"
+            app:layout_constraintTop_toBottomOf="@id/tvGreeting"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvDate"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="12sp"
+            android:textColor="#5C6BC0"
+            android:fontFamily="sans-serif-light"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintTop_toTopOf="@id/tvTitle"
+            app:layout_constraintBottom_toBottomOf="@id/tvTitle"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Hero orb -->
+        <View
+            android:id="@+id/heroOrbOuter"
+            android:layout_width="220dp"
+            android:layout_height="220dp"
+            android:background="@drawable/orb_glow"
+            android:alpha="0.4"
+            android:layout_marginTop="32dp"
+            app:layout_constraintTop_toBottomOf="@id/topBarLine"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <View
+            android:id="@+id/heroOrbInner"
+            android:layout_width="130dp"
+            android:layout_height="130dp"
+            android:background="@drawable/orb_inner"
+            app:layout_constraintTop_toTopOf="@id/heroOrbOuter"
+            app:layout_constraintBottom_toBottomOf="@id/heroOrbOuter"
+            app:layout_constraintStart_toStartOf="@id/heroOrbOuter"
+            app:layout_constraintEnd_toEndOf="@id/heroOrbOuter" />
+
+        <TextView
+            android:id="@+id/tvOrbLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="氣"
+            android:textSize="52sp"
+            android:textColor="#CCffffff"
+            android:fontFamily="sans-serif-thin"
+            app:layout_constraintTop_toTopOf="@id/heroOrbOuter"
+            app:layout_constraintBottom_toBottomOf="@id/heroOrbOuter"
+            app:layout_constraintStart_toStartOf="@id/heroOrbOuter"
+            app:layout_constraintEnd_toEndOf="@id/heroOrbOuter" />
+
+        <!-- Stats row -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardStats"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="28dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:layout_constraintTop_toBottomOf="@id/heroOrbOuter"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="20dp">
+
+                <!-- Today's sessions -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <TextView
+                        android:id="@+id/tvSessionsToday"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="28sp"
+                        android:textColor="@color/white_pure"
+                        android:fontFamily="sans-serif-thin" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="TODAY"
+                        android:textSize="10sp"
+                        android:textColor="#5C6BC0"
+                        android:letterSpacing="0.15" />
+                </LinearLayout>
+
+                <!-- Vertical divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="50dp"
+                    android:background="#222244" />
+
+                <!-- Accuracy -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <TextView
+                        android:id="@+id/tvAccuracy"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="—"
+                        android:textSize="28sp"
+                        android:textColor="@color/indigo_glow"
+                        android:fontFamily="sans-serif-thin" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="ACCURACY"
+                        android:textSize="10sp"
+                        android:textColor="#5C6BC0"
+                        android:letterSpacing="0.15" />
+                </LinearLayout>
+
+                <!-- Vertical divider -->
+                <View
+                    android:layout_width="1dp"
+                    android:layout_height="50dp"
+                    android:background="#222244" />
+
+                <!-- Streak -->
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical"
+                    android:gravity="center">
+                    <TextView
+                        android:id="@+id/tvStreak"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="0"
+                        android:textSize="28sp"
+                        android:textColor="@color/success_green"
+                        android:fontFamily="sans-serif-thin" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="STREAK"
+                        android:textSize="10sp"
+                        android:textColor="#5C6BC0"
+                        android:letterSpacing="0.15" />
+                </LinearLayout>
+
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Begin Practice Button -->
+        <Button
+            android:id="@+id/btnStartSession"
+            android:layout_width="0dp"
+            android:layout_height="60dp"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="20dp"
+            android:text="BEGIN PRACTICE"
+            android:textSize="14sp"
+            android:textColor="@color/white_pure"
+            android:letterSpacing="0.15"
+            android:fontFamily="sans-serif-light"
+            android:background="@drawable/btn_primary"
+            app:layout_constraintTop_toBottomOf="@id/cardStats"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Secondary actions row -->
+        <LinearLayout
+            android:id="@+id/layoutSecondary"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="12dp"
+            app:layout_constraintTop_toBottomOf="@id/btnStartSession"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <Button
+                android:id="@+id/btnHistory"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginEnd="6dp"
+                android:text="HISTORY"
+                android:textSize="12sp"
+                android:textColor="#7986CB"
+                android:letterSpacing="0.12"
+                android:background="@drawable/btn_outline" />
+
+            <Button
+                android:id="@+id/btnGuide"
+                android:layout_width="0dp"
+                android:layout_height="52dp"
+                android:layout_weight="1"
+                android:layout_marginStart="6dp"
+                android:text="GUIDE"
+                android:textSize="12sp"
+                android:textColor="#7986CB"
+                android:letterSpacing="0.12"
+                android:background="@drawable/btn_outline" />
+
+        </LinearLayout>
+
+        <!-- Technique cards -->
+        <TextView
+            android:id="@+id/tvTechniquesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BREATHING MODES"
+            android:textSize="11sp"
+            android:textColor="#5C6BC0"
+            android:letterSpacing="0.2"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="28dp"
+            app:layout_constraintTop_toBottomOf="@id/layoutSecondary"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <View
+            android:id="@+id/dividerTechniques"
+            android:layout_width="match_parent"
+            android:layout_height="1dp"
+            android:background="@drawable/divider_indigo"
+            android:layout_marginTop="8dp"
+            android:layout_marginStart="24dp"
+            android:layout_marginEnd="24dp"
+            app:layout_constraintTop_toBottomOf="@id/tvTechniquesLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Ki Breathing card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardKi"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="10dp"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/dividerTechniques"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/cardKokyu">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="気"
+                    android:textSize="36sp"
+                    android:textColor="#536DFE"
+                    android:fontFamily="sans-serif-thin" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Ki"
+                    android:textSize="15sp"
+                    android:textColor="@color/white_pure"
+                    android:fontFamily="sans-serif-light"
+                    android:layout_marginTop="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Calm mind\n&amp; body"
+                    android:textSize="11sp"
+                    android:textColor="#5C6BC0"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Kokyu-ho card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardKokyu"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="10dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="14dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/dividerTechniques"
+            app:layout_constraintStart_toEndOf="@id/cardKi"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="16dp">
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="呼"
+                    android:textSize="36sp"
+                    android:textColor="#7986CB"
+                    android:fontFamily="sans-serif-thin" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kokyu-ho"
+                    android:textSize="15sp"
+                    android:textColor="@color/white_pure"
+                    android:fontFamily="sans-serif-light"
+                    android:layout_marginTop="4dp" />
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Breath\nmethod"
+                    android:textSize="11sp"
+                    android:textColor="#5C6BC0"
+                    android:layout_marginTop="4dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

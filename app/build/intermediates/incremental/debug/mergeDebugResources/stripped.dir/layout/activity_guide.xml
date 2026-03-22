@@ -1,0 +1,294 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_gradient">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="40dp">
+
+        <ImageButton
+            android:id="@+id/btnBack"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:src="@android:drawable/ic_media_previous"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:tint="#5C6BC0"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="36dp"
+            app:layout_constraintTop_toTopOf="parent"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BREATHING GUIDE"
+            android:textSize="13sp"
+            android:textColor="#7986CB"
+            android:letterSpacing="0.2"
+            android:fontFamily="sans-serif-light"
+            app:layout_constraintTop_toTopOf="@id/btnBack"
+            app:layout_constraintBottom_toBottomOf="@id/btnBack"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent" />
+
+        <!-- Intro card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardIntro"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="16dp"
+            app:cardElevation="8dp"
+            app:layout_constraintTop_toBottomOf="@id/btnBack"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="20dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="呼吸"
+                    android:textSize="48sp"
+                    android:textColor="#536DFE"
+                    android:fontFamily="sans-serif-thin" />
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Kokyu — The Art of Breath"
+                    android:textSize="18sp"
+                    android:textColor="@color/white_pure"
+                    android:fontFamily="sans-serif-light"
+                    android:layout_marginTop="4dp" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Aikido breathing aligns breath with movement to develop internal power, calmness, and Ki (vital energy). Focus on deep, diaphragmatic breathing from the one-point center below the navel."
+                    android:textSize="13sp"
+                    android:textColor="#7986CB"
+                    android:lineSpacingMultiplier="1.5"
+                    android:layout_marginTop="12dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Phases guide -->
+        <TextView
+            android:id="@+id/tvPhasesLabel"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="BREATH PHASES"
+            android:textSize="10sp"
+            android:textColor="#5C6BC0"
+            android:letterSpacing="0.2"
+            android:layout_marginStart="24dp"
+            android:layout_marginTop="24dp"
+            app:layout_constraintTop_toBottomOf="@id/cardIntro"
+            app:layout_constraintStart_toStartOf="parent" />
+
+        <!-- Inhale phase card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardInhale"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="12dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/tvPhasesLabel"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical">
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="60dp"
+                    android:background="#3D5AFE"
+                    android:layout_marginEnd="16dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="INHALE  · 4 sec"
+                        android:textSize="14sp"
+                        android:textColor="@color/white_pure"
+                        android:letterSpacing="0.1"
+                        android:fontFamily="sans-serif-light" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Breathe in through the nose. Expand the chest and belly. Gather energy inward. Feel the tanden rise."
+                        android:textSize="12sp"
+                        android:textColor="#5C6BC0"
+                        android:lineSpacingMultiplier="1.4"
+                        android:layout_marginTop="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Hold phase card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardHold"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/cardInhale"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical">
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="60dp"
+                    android:background="#FFD740"
+                    android:layout_marginEnd="16dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="HOLD  · 2 sec"
+                        android:textSize="14sp"
+                        android:textColor="@color/white_pure"
+                        android:letterSpacing="0.1"
+                        android:fontFamily="sans-serif-light" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Retain breath briefly. Center your focus on the one-point. Still the mind. No tension."
+                        android:textSize="12sp"
+                        android:textColor="#5C6BC0"
+                        android:lineSpacingMultiplier="1.4"
+                        android:layout_marginTop="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Exhale phase card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardExhale"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="10dp"
+            app:cardBackgroundColor="@color/black_card"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="6dp"
+            app:layout_constraintTop_toBottomOf="@id/cardHold"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:padding="18dp"
+                android:gravity="center_vertical">
+                <View
+                    android:layout_width="4dp"
+                    android:layout_height="60dp"
+                    android:background="#69F0AE"
+                    android:layout_marginEnd="16dp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="EXHALE  · 6 sec"
+                        android:textSize="14sp"
+                        android:textColor="@color/white_pure"
+                        android:letterSpacing="0.1"
+                        android:fontFamily="sans-serif-light" />
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Exhale slowly, with a soft 'a' sound. Contract from the center outward. Release power. Let tension dissolve."
+                        android:textSize="12sp"
+                        android:textColor="#5C6BC0"
+                        android:lineSpacingMultiplier="1.4"
+                        android:layout_marginTop="6dp" />
+                </LinearLayout>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Tips card -->
+        <androidx.cardview.widget.CardView
+            android:id="@+id/cardTips"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="20dp"
+            android:layout_marginEnd="20dp"
+            android:layout_marginTop="20dp"
+            app:cardBackgroundColor="#0D3D5AFE"
+            app:cardCornerRadius="14dp"
+            app:cardElevation="4dp"
+            app:layout_constraintTop_toBottomOf="@id/cardExhale"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintEnd_toEndOf="parent">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="18dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DETECTION NOTES"
+                    android:textSize="10sp"
+                    android:textColor="#5C6BC0"
+                    android:letterSpacing="0.2" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="The app listens via your microphone to detect breath phase transitions. A correct cycle requires:\n\n• Audible nasal inhale during the INHALE phase\n• Silence or very low sound during HOLD\n• Audible exhale (soft vocalization optional) during EXHALE\n\nKeep shoulders relaxed and back straight for optimal diaphragmatic movement."
+                    android:textSize="12sp"
+                    android:textColor="#7986CB"
+                    android:lineSpacingMultiplier="1.5"
+                    android:layout_marginTop="10dp" />
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

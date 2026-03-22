@@ -1,0 +1,100 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black_card">#111127</color>
+    <color name="black_pure">#000000</color>
+    <color name="black_soft">#0D0D1A</color>
+    <color name="black_surface">#1C1C3A</color>
+    <color name="card_border">#2A3F51B5</color>
+    <color name="colorAccent">#536DFE</color>
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#1A1A2E</color>
+    <color name="error_red">#FF5252</color>
+    <color name="indigo_accent">#5C6BC0</color>
+    <color name="indigo_deep">#1A1A2E</color>
+    <color name="indigo_glow">#536DFE</color>
+    <color name="indigo_light">#7986CB</color>
+    <color name="indigo_mid">#16213E</color>
+    <color name="indigo_overlay">#4D3F51B5</color>
+    <color name="indigo_primary">#3F51B5</color>
+    <color name="indigo_soft">#3D5AFE</color>
+    <color name="success_green">#69F0AE</color>
+    <color name="warning_amber">#FFD740</color>
+    <color name="white_dim">#7986CB</color>
+    <color name="white_muted">#B0BEC5</color>
+    <color name="white_overlay">#1AFFFFFF</color>
+    <color name="white_pure">#FFFFFF</color>
+    <color name="white_soft">#F8F9FF</color>
+    <dimen name="breath_label_size">36sp</dimen>
+    <dimen name="button_radius">8dp</dimen>
+    <dimen name="card_radius">16dp</dimen>
+    <dimen name="margin_large">24dp</dimen>
+    <dimen name="margin_medium">16dp</dimen>
+    <dimen name="margin_small">8dp</dimen>
+    <dimen name="margin_xl">32dp</dimen>
+    <dimen name="margin_xxl">48dp</dimen>
+    <dimen name="orb_size">200dp</dimen>
+    <dimen name="orb_size_small">120dp</dimen>
+    <dimen name="text_body">14sp</dimen>
+    <dimen name="text_caption">12sp</dimen>
+    <dimen name="text_micro">10sp</dimen>
+    <dimen name="text_subtitle">16sp</dimen>
+    <dimen name="text_title">28sp</dimen>
+    <string name="app_name">Kokyu</string>
+    <string name="best_streak">Best Streak</string>
+    <string name="correct">Correct</string>
+    <string name="exhale">EXHALE</string>
+    <string name="guide">Breathing Guide</string>
+    <string name="hold">HOLD</string>
+    <string name="inhale">INHALE</string>
+    <string name="ki_energy">Ki Energy</string>
+    <string name="listening">Listening…</string>
+    <string name="needs_work">Needs Work</string>
+    <string name="overall_accuracy">Overall Accuracy</string>
+    <string name="session_complete">Session Complete</string>
+    <string name="sessions_today">Sessions Today</string>
+    <string name="start_session">Begin Practice</string>
+    <string name="subtitle">Aikido Breath Training</string>
+    <string name="tanden">Tanden Focus</string>
+    <string name="tap_to_start">Tap to begin</string>
+    <string name="view_history">Session History</string>
+    <style name="TextAppearance.Kokyu.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/white_muted</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+    <style name="TextAppearance.Kokyu.Title" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:fontFamily">sans-serif-thin</item>
+    </style>
+    <style name="Theme.AikidoBreath" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorPrimaryVariant">@color/indigo_deep</item>
+        <item name="colorOnPrimary">@color/white_pure</item>
+        <item name="colorSecondary">@color/indigo_glow</item>
+        <item name="colorOnSecondary">@color/white_pure</item>
+        <item name="android:colorBackground">@color/black_soft</item>
+        <item name="colorSurface">@color/black_card</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+        <item name="android:windowBackground">@color/black_soft</item>
+        <item name="android:statusBarColor">@color/black_pure</item>
+        <item name="android:navigationBarColor">@color/black_pure</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+    <style name="Theme.AikidoBreath.Splash" parent="Theme.AikidoBreath">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+    <style name="Widget.Kokyu.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="backgroundTint">@color/indigo_primary</item>
+    </style>
+    <style name="Widget.Kokyu.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/black_card</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+</resources>

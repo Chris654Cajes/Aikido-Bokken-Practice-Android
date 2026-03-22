@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Palette -->
+    <color name="indigo_deep">#1A1A2E</color>
+    <color name="indigo_mid">#16213E</color>
+    <color name="indigo_primary">#3F51B5</color>
+    <color name="indigo_accent">#5C6BC0</color>
+    <color name="indigo_light">#7986CB</color>
+    <color name="indigo_glow">#536DFE</color>
+    <color name="indigo_soft">#3D5AFE</color>
+
+    <!-- Whites -->
+    <color name="white_pure">#FFFFFF</color>
+    <color name="white_soft">#F8F9FF</color>
+    <color name="white_muted">#B0BEC5</color>
+    <color name="white_dim">#7986CB</color>
+
+    <!-- Blacks -->
+    <color name="black_pure">#000000</color>
+    <color name="black_soft">#0D0D1A</color>
+    <color name="black_card">#111127</color>
+    <color name="black_surface">#1C1C3A</color>
+
+    <!-- Status Colors -->
+    <color name="success_green">#69F0AE</color>
+    <color name="warning_amber">#FFD740</color>
+    <color name="error_red">#FF5252</color>
+
+    <!-- Transparency overlays -->
+    <color name="indigo_overlay">#4D3F51B5</color>
+    <color name="white_overlay">#1AFFFFFF</color>
+    <color name="card_border">#2A3F51B5</color>
+
+    <!-- Material Theme -->
+    <color name="colorPrimary">#3F51B5</color>
+    <color name="colorPrimaryDark">#1A1A2E</color>
+    <color name="colorAccent">#536DFE</color>
+</resources>

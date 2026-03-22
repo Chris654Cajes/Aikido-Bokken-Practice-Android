@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.AikidoBreath" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/indigo_primary</item>
+        <item name="colorPrimaryVariant">@color/indigo_deep</item>
+        <item name="colorOnPrimary">@color/white_pure</item>
+        <item name="colorSecondary">@color/indigo_glow</item>
+        <item name="colorOnSecondary">@color/white_pure</item>
+        <item name="android:colorBackground">@color/black_soft</item>
+        <item name="colorSurface">@color/black_card</item>
+        <item name="colorOnSurface">@color/white_pure</item>
+        <item name="android:windowBackground">@color/black_soft</item>
+        <item name="android:statusBarColor">@color/black_pure</item>
+        <item name="android:navigationBarColor">@color/black_pure</item>
+        <item name="android:fontFamily">sans-serif-light</item>
+    </style>
+
+    <style name="Theme.AikidoBreath.Splash" parent="Theme.AikidoBreath">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+    </style>
+
+    <style name="TextAppearance.Kokyu.Title" parent="TextAppearance.MaterialComponents.Headline4">
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">0.15</item>
+        <item name="android:fontFamily">sans-serif-thin</item>
+    </style>
+
+    <style name="TextAppearance.Kokyu.Body" parent="TextAppearance.MaterialComponents.Body1">
+        <item name="android:textColor">@color/white_muted</item>
+        <item name="android:letterSpacing">0.05</item>
+    </style>
+
+    <style name="Widget.Kokyu.Button" parent="Widget.MaterialComponents.Button">
+        <item name="android:textColor">@color/white_pure</item>
+        <item name="android:letterSpacing">0.12</item>
+        <item name="android:paddingTop">14dp</item>
+        <item name="android:paddingBottom">14dp</item>
+        <item name="cornerRadius">4dp</item>
+        <item name="backgroundTint">@color/indigo_primary</item>
+    </style>
+
+    <style name="Widget.Kokyu.CardView" parent="Widget.MaterialComponents.CardView">
+        <item name="cardBackgroundColor">@color/black_card</item>
+        <item name="cardElevation">8dp</item>
+        <item name="cardCornerRadius">16dp</item>
+    </style>
+</resources>
